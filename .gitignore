@@ -1,0 +1,5 @@
+.env
+*.env
+state.db
+__pycache__/
+*.pyc

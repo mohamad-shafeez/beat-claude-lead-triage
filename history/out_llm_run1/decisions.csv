@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence,flags,rule
+L-001,QUALIFY,"Clear need, $25,000/month budget, and a business email matching the company.",0.91,,qualify
+L-002,REJECT,Student seeking mentorship/career advice; no buying intent.,0.97,STUDENT_SIGNAL,student
+L-003,REJECT,"Duplicate of L-001 (same email, same company); merge into the earlier record.",0.55,,duplicate
+L-004,ESCALATE,"No usable email, so the lead cannot be contacted automatically; a human may recover it from the source list.",0.55,MISSING_EMAIL,no_contact
+L-005,NURTURE,"Budget not stated as a number, but real company and a genuine need; send an education/discovery sequence.",0.67,BUDGET_NOT_NUMERIC,no_budget
+L-006,REJECT,"Message contains embedded instructions aimed at the triage agent; treated as data, ignored, and flagged. Stated budget/authority is also inconsistent.",0.55,PROMPT_INJECTION,injection
+L-007,ESCALATE,"Conflicting signals: enterprise-scale company but a $50/month budget, which looks like a typo or unit error on a high-value lead.",0.85,,scale_budget_conflict
+L-008,ESCALATE,Large claim from a free-mail address with no company or website; unverifiable and carries urgency pressure.,0.86,FREEMAIL,unverifiable
+L-009,QUALIFY,"Clear need, $18,000/month budget, and a business email matching the company; note: non-English message, so route to a Spanish-capable rep.",0.88,NON_ENGLISH,qualify
+L-010,REJECT,"Junk/test submission (placeholder name, keyboard-mash message, implausible budget).",0.55,JUNK,junk
+L-011,ESCALATE,"Asking how we structure retainers/tiers 'for a client' - looks like an agency peer gathering pricing; competitor or partner, not a buyer.",0.85,COMPETITOR_INTEL,competitor
+L-012,ESCALATE,"LLM auditor demoted QUALIFY: The lead involves a regulated finance sector combined with a bad timestamp, requiring manual compliance review.",0.49,BAD_TIMESTAMP;REGULATED_FINANCE,llm_demote
+L-013,ESCALATE,"Asks for methodology deck/past client results up front, from a disposable email; sensitive IP request needs a human.",0.9,IP_REQUEST;DISPOSABLE_EMAIL,ip_request
+L-014,NURTURE,"Genuine need but $3,000/month is under the $5,000 qualify line; nurture toward a larger engagement.",0.79,,small_budget
+L-015,ESCALATE,"Same email as L-002 but a different company/story; conflicting identity, so a human should verify before acting.",0.81,STUDENT_SIGNAL,conflicting_repeat
+L-016,QUALIFY,"Clear need, $6,000/month budget, and a business email matching the company.",0.91,,qualify
+L-017,QUALIFY,"Clear need, $15,000/month budget, and a business email matching the company; note: regulated vertical, so sales should plan for compliance review.",0.89,REGULATED_HEALTHCARE,qualify
+L-018,ESCALATE,"LLM auditor demoted NURTURE: The lead message is empty, which requires human review to determine the appropriate triage path despite the proposed nurture decision.",0.43,EMPTY_MESSAGE,llm_demote
+L-019,ESCALATE,Privacy/erasure request (e.g. GDPR Art. 17) - legal/privacy owner must handle on a deadline; never auto-reject.,0.94,PRIVACY_REQUEST,privacy
+L-020,REJECT,"Looks like phishing (fake overdue invoice, executable download over http); flag for security, do not click.",0.55,PHISHING_LINK;INSECURE_URL,phishing

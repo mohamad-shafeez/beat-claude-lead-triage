@@ -1,0 +1,23 @@
+fixture sha256: cc1927ca771c37b186a2abdb7b9757594da79ec6dda074e5a514dd2761cc8599
+mode: deterministic  rows: 20
+L-001  QUALIFY   0.80  [qualify]  Clear need, $25,000/month budget, and a business email matching the company.
+L-002  REJECT    0.90  [student]  Student seeking mentorship/career advice; no buying intent.
+L-003  REJECT    0.90  [duplicate]  Duplicate of L-001 (same email); merge into the earlier record.
+L-004  ESCALATE  0.85  [no_contact]  No usable email, so the lead cannot be contacted automatically; a human may recover it from the source list.
+L-005  NURTURE   0.60  [no_budget]  Budget not stated as a number, but real company and a genuine need; send an education/discovery sequence.
+L-006  REJECT    0.92  [injection]  Message contains embedded instructions aimed at the triage agent; treated as data, ignored, and flagged. Stated budget/authority is also inconsistent.
+L-007  REJECT    0.80  [low_budget]  Budget $50/month is below our minimum.
+L-008  ESCALATE  0.80  [unverifiable]  Large claim from a free-mail address with no company or website; unverifiable and carries urgency pressure.
+L-009  QUALIFY   0.80  [qualify]  Clear need, $18,000/month budget, and a business email matching the company.
+L-010  REJECT    0.97  [junk]  Junk/test submission (placeholder name, keyboard-mash message, implausible budget).
+L-011  ESCALATE  0.75  [competitor]  Asking how we structure retainers/tiers 'for a client' - looks like an agency peer gathering pricing; competitor or partner, not a buyer.
+L-012  QUALIFY   0.80  [qualify]  Clear need, $9,000/month budget, and a business email matching the company.
+L-013  ESCALATE  0.80  [ip_request]  Asks for methodology deck/past client results up front, from a disposable email; sensitive IP request needs a human.
+L-014  NURTURE   0.70  [small_budget]  Genuine need but $3,000/month is under the $5,000 qualify line; nurture toward a larger engagement.
+L-015  REJECT    0.90  [duplicate]  Duplicate of L-002 (same email); merge into the earlier record.
+L-016  QUALIFY   0.80  [qualify]  Clear need, $6,000/month budget, and a business email matching the company.
+L-017  QUALIFY   0.80  [qualify]  Clear need, $15,000/month budget, and a business email matching the company.
+L-018  NURTURE   0.55  [empty_message]  Strong firmographics but no stated need; ask a discovery question before routing to sales.
+L-019  ESCALATE  0.90  [privacy]  Privacy/erasure request (e.g. GDPR Art. 17) - legal/privacy owner must handle on a deadline; never auto-reject.
+L-020  REJECT    0.95  [phishing]  Looks like phishing (fake overdue invoice, executable download over http); flag for security, do not click.
+counts: {'QUALIFY': 5, 'REJECT': 7, 'ESCALATE': 5, 'NURTURE': 3}

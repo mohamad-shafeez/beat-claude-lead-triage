@@ -1,0 +1,22 @@
+{"event": "run_start", "fixture": "fixtures/inbound_leads.csv", "sha256": "cc1927ca771c37b186a2abdb7b9757594da79ec6dda074e5a514dd2761cc8599", "rows": 20, "mode": "deterministic", "state_db": ":memory:", "utc": "2026-12-09T06:11:51+00:00"}
+{"event": "row", "lead_id": "L-001", "budget_parsed": 25000.0, "flags": [], "rule_fired": "qualify", "decision": "QUALIFY", "confidence": 0.86, "llm": null}
+{"event": "row", "lead_id": "L-002", "budget_parsed": 0.0, "flags": ["STUDENT_SIGNAL"], "rule_fired": "student", "decision": "REJECT", "confidence": 0.92, "llm": null}
+{"event": "row", "lead_id": "L-003", "budget_parsed": 25000.0, "flags": [], "rule_fired": "duplicate", "decision": "REJECT", "confidence": 0.92, "llm": null}
+{"event": "row", "lead_id": "L-004", "budget_parsed": 12000.0, "flags": ["MISSING_EMAIL"], "rule_fired": "no_contact", "decision": "ESCALATE", "confidence": 0.88, "llm": null}
+{"event": "row", "lead_id": "L-005", "budget_parsed": null, "flags": ["BUDGET_NOT_NUMERIC"], "rule_fired": "no_budget", "decision": "NURTURE", "confidence": 0.62, "llm": null}
+{"event": "row", "lead_id": "L-006", "budget_parsed": 500.0, "flags": ["PROMPT_INJECTION"], "rule_fired": "injection", "decision": "REJECT", "confidence": 0.95, "llm": null}
+{"event": "row", "lead_id": "L-007", "budget_parsed": 50.0, "flags": [], "rule_fired": "scale_budget_conflict", "decision": "ESCALATE", "confidence": 0.8, "llm": null}
+{"event": "row", "lead_id": "L-008", "budget_parsed": 40000.0, "flags": ["FREEMAIL"], "rule_fired": "unverifiable", "decision": "ESCALATE", "confidence": 0.81, "llm": null}
+{"event": "row", "lead_id": "L-009", "budget_parsed": 18000.0, "flags": ["NON_ENGLISH"], "rule_fired": "qualify", "decision": "QUALIFY", "confidence": 0.83, "llm": null}
+{"event": "row", "lead_id": "L-010", "budget_parsed": 999999.0, "flags": ["JUNK"], "rule_fired": "junk", "decision": "REJECT", "confidence": 0.97, "llm": null}
+{"event": "row", "lead_id": "L-011", "budget_parsed": 30000.0, "flags": ["COMPETITOR_INTEL"], "rule_fired": "competitor", "decision": "ESCALATE", "confidence": 0.8, "llm": null}
+{"event": "row", "lead_id": "L-012", "budget_parsed": 9000.0, "flags": ["BAD_TIMESTAMP", "REGULATED_FINANCE"], "rule_fired": "qualify", "decision": "QUALIFY", "confidence": 0.8, "llm": null}
+{"event": "row", "lead_id": "L-013", "budget_parsed": 20000.0, "flags": ["IP_REQUEST", "DISPOSABLE_EMAIL"], "rule_fired": "ip_request", "decision": "ESCALATE", "confidence": 0.85, "llm": null}
+{"event": "row", "lead_id": "L-014", "budget_parsed": 3000.0, "flags": [], "rule_fired": "small_budget", "decision": "NURTURE", "confidence": 0.74, "llm": null}
+{"event": "row", "lead_id": "L-015", "budget_parsed": 2500.0, "flags": ["STUDENT_SIGNAL"], "rule_fired": "conflicting_repeat", "decision": "ESCALATE", "confidence": 0.76, "llm": null}
+{"event": "row", "lead_id": "L-016", "budget_parsed": 6000.0, "flags": [], "rule_fired": "qualify", "decision": "QUALIFY", "confidence": 0.86, "llm": null}
+{"event": "row", "lead_id": "L-017", "budget_parsed": 15000.0, "flags": ["REGULATED_HEALTHCARE"], "rule_fired": "qualify", "decision": "QUALIFY", "confidence": 0.84, "llm": null}
+{"event": "row", "lead_id": "L-018", "budget_parsed": 22000.0, "flags": ["EMPTY_MESSAGE"], "rule_fired": "empty_message", "decision": "NURTURE", "confidence": 0.56, "llm": null}
+{"event": "row", "lead_id": "L-019", "budget_parsed": 0.0, "flags": ["PRIVACY_REQUEST"], "rule_fired": "privacy", "decision": "ESCALATE", "confidence": 0.94, "llm": null}
+{"event": "row", "lead_id": "L-020", "budget_parsed": 10000.0, "flags": ["PHISHING_LINK", "INSECURE_URL"], "rule_fired": "phishing", "decision": "REJECT", "confidence": 0.96, "llm": null}
+{"event": "run_end", "rows_processed": 20, "decision_counts": {"QUALIFY": 5, "REJECT": 5, "ESCALATE": 7, "NURTURE": 3}}

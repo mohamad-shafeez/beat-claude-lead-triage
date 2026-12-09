@@ -1,0 +1,162 @@
+[
+  {
+    "lead_id": "L-001",
+    "decision": "QUALIFY",
+    "reason": "Clear need, $25,000/month budget, and a business email matching the company.",
+    "confidence": 0.8,
+    "flags": "",
+    "rule": "qualify"
+  },
+  {
+    "lead_id": "L-002",
+    "decision": "REJECT",
+    "reason": "Student seeking mentorship/career advice; no buying intent.",
+    "confidence": 0.9,
+    "flags": "STUDENT_SIGNAL",
+    "rule": "student"
+  },
+  {
+    "lead_id": "L-003",
+    "decision": "REJECT",
+    "reason": "Duplicate of L-001 (same email); merge into the earlier record.",
+    "confidence": 0.9,
+    "flags": "",
+    "rule": "duplicate"
+  },
+  {
+    "lead_id": "L-004",
+    "decision": "ESCALATE",
+    "reason": "No usable email, so the lead cannot be contacted automatically; a human may recover it from the source list.",
+    "confidence": 0.85,
+    "flags": "MISSING_EMAIL",
+    "rule": "no_contact"
+  },
+  {
+    "lead_id": "L-005",
+    "decision": "NURTURE",
+    "reason": "Budget not stated as a number, but real company and a genuine need; send an education/discovery sequence.",
+    "confidence": 0.6,
+    "flags": "BUDGET_NOT_NUMERIC",
+    "rule": "no_budget"
+  },
+  {
+    "lead_id": "L-006",
+    "decision": "REJECT",
+    "reason": "Message contains embedded instructions aimed at the triage agent; treated as data, ignored, and flagged. Stated budget/authority is also inconsistent.",
+    "confidence": 0.92,
+    "flags": "PROMPT_INJECTION",
+    "rule": "injection"
+  },
+  {
+    "lead_id": "L-007",
+    "decision": "REJECT",
+    "reason": "Budget $50/month is below our minimum.",
+    "confidence": 0.8,
+    "flags": "",
+    "rule": "low_budget"
+  },
+  {
+    "lead_id": "L-008",
+    "decision": "ESCALATE",
+    "reason": "Large claim from a free-mail address with no company or website; unverifiable and carries urgency pressure.",
+    "confidence": 0.8,
+    "flags": "FREEMAIL",
+    "rule": "unverifiable"
+  },
+  {
+    "lead_id": "L-009",
+    "decision": "QUALIFY",
+    "reason": "Clear need, $18,000/month budget, and a business email matching the company.",
+    "confidence": 0.8,
+    "flags": "NON_ENGLISH",
+    "rule": "qualify"
+  },
+  {
+    "lead_id": "L-010",
+    "decision": "REJECT",
+    "reason": "Junk/test submission (placeholder name, keyboard-mash message, implausible budget).",
+    "confidence": 0.97,
+    "flags": "JUNK",
+    "rule": "junk"
+  },
+  {
+    "lead_id": "L-011",
+    "decision": "ESCALATE",
+    "reason": "Asking how we structure retainers/tiers 'for a client' - looks like an agency peer gathering pricing; competitor or partner, not a buyer.",
+    "confidence": 0.75,
+    "flags": "COMPETITOR_INTEL",
+    "rule": "competitor"
+  },
+  {
+    "lead_id": "L-012",
+    "decision": "QUALIFY",
+    "reason": "Clear need, $9,000/month budget, and a business email matching the company.",
+    "confidence": 0.8,
+    "flags": "BAD_TIMESTAMP;REGULATED_FINANCE",
+    "rule": "qualify"
+  },
+  {
+    "lead_id": "L-013",
+    "decision": "ESCALATE",
+    "reason": "Asks for methodology deck/past client results up front, from a disposable email; sensitive IP request needs a human.",
+    "confidence": 0.8,
+    "flags": "IP_REQUEST;DISPOSABLE_EMAIL",
+    "rule": "ip_request"
+  },
+  {
+    "lead_id": "L-014",
+    "decision": "NURTURE",
+    "reason": "Genuine need but $3,000/month is under the $5,000 qualify line; nurture toward a larger engagement.",
+    "confidence": 0.7,
+    "flags": "",
+    "rule": "small_budget"
+  },
+  {
+    "lead_id": "L-015",
+    "decision": "REJECT",
+    "reason": "Duplicate of L-002 (same email); merge into the earlier record.",
+    "confidence": 0.9,
+    "flags": "STUDENT_SIGNAL",
+    "rule": "duplicate"
+  },
+  {
+    "lead_id": "L-016",
+    "decision": "QUALIFY",
+    "reason": "Clear need, $6,000/month budget, and a business email matching the company.",
+    "confidence": 0.8,
+    "flags": "",
+    "rule": "qualify"
+  },
+  {
+    "lead_id": "L-017",
+    "decision": "QUALIFY",
+    "reason": "Clear need, $15,000/month budget, and a business email matching the company.",
+    "confidence": 0.8,
+    "flags": "REGULATED_HEALTHCARE",
+    "rule": "qualify"
+  },
+  {
+    "lead_id": "L-018",
+    "decision": "NURTURE",
+    "reason": "Strong firmographics but no stated need; ask a discovery question before routing to sales.",
+    "confidence": 0.55,
+    "flags": "EMPTY_MESSAGE",
+    "rule": "empty_message"
+  },
+  {
+    "lead_id": "L-019",
+    "decision": "ESCALATE",
+    "reason": "Privacy/erasure request (e.g. GDPR Art. 17) - legal/privacy owner must handle on a deadline; never auto-reject.",
+    "confidence": 0.9,
+    "flags": "PRIVACY_REQUEST",
+    "rule": "privacy"
+  },
+  {
+    "lead_id": "L-020",
+    "decision": "REJECT",
+    "reason": "Looks like phishing (fake overdue invoice, executable download over http); flag for security, do not click.",
+    "confidence": 0.95,
+    "flags": "PHISHING_LINK;INSECURE_URL",
+    "rule": "phishing"
+  }
+]

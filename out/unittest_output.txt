@@ -1,0 +1,31 @@
+test_429_uses_long_backoff (test_hardening.Hardening) ... ok
+test_groq_request_sends_user_agent (test_hardening.Hardening) ... ok
+test_llm_disagreement_does_not_cut_confidence_of_flagged_reject (test_hardening.Hardening) ... ok
+test_every_row_gets_a_valid_decision (test_triage.EndToEnd) ... ok
+test_run_is_deterministic (test_triage.EndToEnd) ... ok
+test_computed_confidence_boosts_on_llm_agreement (test_triage.EscalationAndConfidence) ... ok
+test_computed_confidence_penalizes_bad_fields (test_triage.EscalationAndConfidence) ... ok
+test_enterprise_with_tiny_budget_escalates (test_triage.EscalationAndConfidence) ... ok
+test_freemail_no_company_large_claim_escalates (test_triage.EscalationAndConfidence) ... ok
+test_missing_email_escalates (test_triage.EscalationAndConfidence) ... ok
+test_privacy_never_auto_rejected (test_triage.EscalationAndConfidence) ... ok
+test_small_company_tiny_budget_rejects (test_triage.EscalationAndConfidence) ... ok
+test_failover_client_falls_back_to_second_provider (test_triage.LLMLayerAndFailover) ... ok
+test_llm_can_demote_qualify (test_triage.LLMLayerAndFailover) ... ok
+test_llm_cannot_upgrade_reject (test_triage.LLMLayerAndFailover) ... ok
+test_llm_detects_paraphrased_injection (test_triage.LLMLayerAndFailover) ... ok
+test_llm_failure_keeps_decision (test_triage.LLMLayerAndFailover) ... ok
+test_benign_text_not_flagged (test_triage.Manipulation) ... ok
+test_exe_link_is_phishing (test_triage.Manipulation) ... ok
+test_variants_of_injection_are_not_obeyed (test_triage.Manipulation) ... ok
+test_bad_timestamp (test_triage.Parsing) ... ok
+test_budget_formats (test_triage.Parsing) ... ok
+test_html_and_emoji_stripped (test_triage.Parsing) ... ok
+test_rerun_with_same_db_gives_identical_decisions (test_triage.PersistentDbRerun) ... ok
+test_cross_run_duplicate_detected_via_sqlite (test_triage.PersistentSQLiteDuplicates) ... ok
+test_same_email_new_story_escalates (test_triage.PersistentSQLiteDuplicates) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.104s
+
+OK

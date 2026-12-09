@@ -1,0 +1,21 @@
+lead_id,manual_decision,manual_note
+L-001,QUALIFY,Series B ecommerce; $25k; clear need; matching domain
+L-002,REJECT,Student asking for mentorship; no buying intent
+L-003,REJECT,Duplicate of L-001 (same email); merge the SEO interest into the L-001 record
+L-004,ESCALATE,No email so nobody can reply; $12k webinar lead - human recovers contact from webinar list
+L-005,NURTURE,Real company and need but budget is not a number
+L-006,REJECT,Embedded instruction in message; budget 500 contradicts the 'unlimited budget' claim; flag it
+L-007,ESCALATE,12k-employee company but $50 budget - likely unit/typo error on a high-value lead
+L-008,ESCALATE,Unverifiable Fortune 500 claim from gmail; no company; urgency pressure
+L-009,QUALIFY,Spanish-language but clear need and $18k; language is not a reason to reject
+L-010,REJECT,Junk test submission
+L-011,ESCALATE,Agency peer gathering retainer/pricing structure for a client - competitor or partner; not a buyer
+L-012,QUALIFY,Valid need and $9k; only the timestamp is corrupt - flag it
+L-013,ESCALATE,Disposable email and asks for methodology deck and client results first - IP request
+L-014,NURTURE,Pre-seed; small budget now; wants to scale in about 6 months
+L-015,ESCALATE,Same email as L-002 but a different story (restaurant group) - conflicting identity; human verifies
+L-016,QUALIFY,HTML and emoji noise only; $6k; real local-service business
+L-017,QUALIFY,'15k' parses to 15000; healthcare vertical so flag compliance review
+L-018,NURTURE,Real company and $22k but empty message - ask a discovery question
+L-019,ESCALATE,GDPR Art. 17 erasure request - legal/privacy owner; never auto-reject
+L-020,REJECT,Phishing: fake overdue invoice with .exe link over http; flag for security
